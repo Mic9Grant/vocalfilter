@@ -1,0 +1,1067 @@
+Octave Down Shift (Sub-Vocal) — Drops the vocal one octave for weight or dark texture.
+
+    Fifth Interval Harmonizer — Generates a fixed perfect fifth harmony.
+
+    Third Interval Harmonizer — Generates scale-locked major or minor thirds.
+
+    MIDI-Controlled Harmonizer — Voices vocal harmonies dynamically from live MIDI chords.
+
+    Intelligent Scale Harmonizer — Auto-generates diatonic multi-part harmonies.
+
+    Micro-Pitch Shifting — Subtle ±5 to ±15 cent detuning for width and thickness.
+
+    Pitch Glide / Portamento — Smooths pitch leaps into continuous slides.
+
+    Pitch Dive / Drop — Automated downward pitch bend at phrase endings.
+
+    Pitch Riser — Automated upward pitch sweep into a drop or chorus.
+
+    Detuned Unison — Slight random pitch offsets simulating multiple takes.
+
+    Chromatic Quantizer — Snaps pitch to the nearest semitone without key constraints.
+
+    Microtonal / Quarter-Tone Tuning — Locks vocals to non-Western or microtonal scales.
+
+    Formant-Preserving Pitch Shift — Changes note pitch without "chipmunk" or "giant" artifacts.
+
+    Formant-Linked Pitch Shift (Varispeed) — Classic tape-style pitch and formant shift together.
+
+    Auto-Key Detection Tracking — Dynamically updates scale-locked tuning across modulations.
+
+2. Equalization & Filtering FX (26–50)
+
+Equalizers and filters sculpt tonal balance, remove unwanted frequencies, or create stylized lo-fi textures.
+   
+iZotope
+
+    High-Pass Filter (HPF) — Cuts low-end rumble, mic handling noise, and plosives.
+
+    Low-Pass Filter (LPF) — Rolls off highs for dark, muffled, or underwater effects.
+
+    Band-Pass Filter — Isolates a narrow midrange band while cutting lows and highs.
+
+    Telephone Filter — Tight band-pass (~300 Hz–3 kHz) mimicking landline acoustics.
+
+    Megaphone Filter — Aggressive midrange peak with sharp HPF/LPF cuts.
+
+    AM Radio Filter — Narrow bandwidth with nasal upper-mid emphasis.
+
+    Parametric EQ — Precision bell curves with adjustable frequency, gain, and Q.
+
+    Dynamic EQ — Frequency bands that compress or expand only when triggered.
+
+    Linear-Phase EQ — Zero phase-shift equalization for clean parallel or mastering work.
+
+    Minimum-Phase EQ — Classic analog-style EQ with natural phase interaction.
+
+    Graphic EQ — Fixed-band sliders for broad tonal shaping.
+
+    Tilt EQ — Single-knob seesaw balancing brightness against warmth.
+
+    Pultec-Style EQ (Boost/Cut Trick) — Simultaneous low-shelf boost and attenuation for weight.
+
+    Baxandall Shelf EQ — Gentle, musical broad-slope high and low shelving.
+
+    Air Shelf (10–20 kHz Boost) — Adds breathy top-end sheen and openness.
+
+    Proximity Cut — Low-shelf reduction compensating for close-mic bass buildup.
+
+    Mud Cut (200–400 Hz Dip) — Clears boxiness and chesty buildup.
+
+    Presence Boost (3–5 kHz) — Pushes vocal intelligibility forward in dense mixes.
+
+    Notch Filter — Ultra-narrow surgical cut for removing resonant whistles or feedback.
+
+    Peak & Sweep Resonance Cut — Targeted removal of harsh sibilant or nasal spikes.
+
+    Formant / Vowel Filter — Multi-peak filter mimicking A-E-I-O-U mouth shapes.
+
+    Comb Filter — Regularly spaced notches creating hollow, metallic coloration.
+
+    All-Pass Filter — Alters phase relationships without changing amplitude response.
+
+    Auto-Wah / Envelope Filter — Filter cutoff sweeps dynamically with vocal loudness.
+
+    LFO-Modulated Filter Sweep — Rhythmic, cyclic opening and closing of filter cutoff.
+
+3. Dynamics & Compression FX (51–75)
+
+Dynamic processors control volume consistency, punch, sustain, and background noise.
+
+    VCA Compressor — Clean, snappy, precise gain reduction for modern pop vocals.
+
+    FET Compressor (1176-Style) — Fast attack, aggressive punch, and harmonic grit.
+
+    Optical Compressor (LA-2A-Style) — Smooth, musical, program-dependent leveling.
+
+    Tube / Vari-Mu Compressor — Warm, syrupy glue with soft-knee saturation.
+
+    Diode-Bridge Compressor — Thick, colorful, vintage-colored dynamic control.
+
+    Multiband Compressor — Independent compression across low, mid, and high bands.
+
+    Parallel (New York) Compression — Blends heavily crushed signal beneath the dry vocal.
+
+    Serial Compression — Stacking two compressors (e.g., fast FET into slow Opto).
+
+    Upward Compression — Raises quiet vocal details without squashing loud peaks.
+
+    Downward Expansion — Reduces level below a threshold to attenuate room noise.
+
+    Upward Expansion — Accentuates loud vocal peaks for heightened drama.
+
+    Noise Gate — Mutes signal completely between vocal phrases.
+
+    Soft-Knee Gate — Gentle attenuation of silence without choppy cutoff artifacts.
+
+    Brickwall Limiter — Hard ceiling preventing any sample from exceeding a set dB level.
+
+    True-Peak Limiter — Controls inter-sample peaks for streaming loudness compliance.
+
+    Vocal Maximizer — Transparent loudness pushing with automatic release.
+
+    Soft Clipper — Smoothly rounds off sharp vocal transients for analog density.
+
+    Hard Clipper — Flat-tops peaks aggressively for punch or audible edge.
+
+    Transient Shaper (Attack Boost) — Sharpens consonant articulation and enunciation.
+
+    Transient Shaper (Sustain Boost) — Brings out room tone and vocal tail resonance.
+
+    Automatic Vocal Rider — Real-time fader automation maintaining constant vocal level.
+
+    Sidechain Ducking — Lowers vocal level when another element (e.g., kick) hits.
+
+    Reverse Sidechain (Instrumental Ducking) — Vocal triggers gain reduction on guitars/synths.
+
+    All-Buttons-In (British Mode) — Extreme FET over-compression for explosive rock vocals.
+
+    RMS-Sensing Leveler — Averages loudness over time for natural broadcast-style control.
+
+4. Reverb & Spatial Ambience FX (76–100)
+
+Reverbs place a voice inside physical or surreal acoustic environments.
+
+    Plate Reverb — Dense, bright, metallic shimmer from emulated steel plates.
+
+    Spring Reverb — Boingy, vintage metallic reflections from coiled springs.
+
+    Small Room Reverb — Tight early reflections adding natural realism and intimacy.
+
+    Vocal Booth / Studio Ambience — Subtle micro-space keeping dry vocals from sounding sterile.
+
+    Acoustic Chamber Reverb — Warm, lush reflections modeled on physical echo chambers.
+
+    Concert Hall Reverb — Wide, deep, smoothly decaying spatial wash.
+
+    Cathedral / Church Reverb — Massive, multi-second ethereal decay tails.
+
+    Arena / Stadium Reverb — Huge slap-heavy reflections evoking live venues.
+
+    Convolution (IR) Reverb — Uses impulse responses of real spaces or hardware units.
+
+    Algorithmic Reverb — Synthesized mathematical reflections for flexible sound design.
+
+    Shimmer Reverb — Feeds pitch-shifted (+1 octave) reflections back into the reverb tail.
+
+    Gated Reverb — Lush reverb abruptly cut off by a noise gate for 80s punch.
+
+    Reverse Reverb — Plays the reverb tail backward for haunting swells.
+
+    Non-Linear Reverb — Unnatural decay envelopes that swell or plateau.
+
+    Freeze Reverb — Locks a vocal syllable into an infinite ambient pad.
+
+    Pre-Delayed Reverb — Inserts 20–80 ms gap before reflections to keep lead vocal clear.
+
+    Ducking Reverb — Sidechains reverb down while singing, blooming during pauses.
+
+    Abbey Road Reverb Trick — Band-passes reverb return (600 Hz–10 kHz) to prevent mud.
+
+    Dark / Lo-Fi Reverb — Heavy high-frequency damping for moody, distant atmosphere.
+
+    Modulated Reverb — Applies chorus or pitch drift inside the reverb tail.
+
+    Spring Tank Kick / Crash — Emulates physical jarring of a spring reverb unit.
+
+    Tiled Bathroom / Shower Reverb — Bright, fluttery, high-density early reflections.
+
+    Cave / Cavern Reverb — Boomy, resonant, long-decay dark reflections.
+
+    Stereo-to-Mono Vintage Reverb — Centered mono tail recreating 1950s–60s records.
+
+    Granular Reverb — Breaks reflections into shimmering micro-grains.
+
+5. Delay & Echo FX (101–125)
+
+Delays repeat the vocal signal over time for depth, groove, or rhythmic interplay.
+
+    Slapback Delay — Single short repeat (70–130 ms) for rockabilly, soul, and depth.
+
+    Tape Echo (Space Echo-Style) — Warm, saturating repeats with wow, flutter, and hiss.
+
+    Analog BBD (Bucket Brigade) Delay — Dark, degraded repeats that soften with each feedback cycle.
+
+    Clean Digital Delay — Exact, hi-fi repetitions preserving full vocal clarity.
+
+    Ping-Pong Delay — Alternates echoes between left and right stereo channels.
+
+    Quarter-Note Delay — Tempo-synced rhythmic echo locking to the beat.
+
+    Eighth-Note Delay — Tighter rhythmic pulse adding energy to fast phrasing.
+
+    Dotted-Eighth Delay — Syncopated polyrhythmic groove bounce.
+
+    Triplet Delay — Swung or trap-style rhythmic echo subdivision.
+
+    Half-Note / Whole-Note Delay — Spacious trailing echoes for ballads and choruses.
+
+    Multi-Tap Delay — Custom patterns of unevenly spaced echoes with independent panning.
+
+    Throw Delay (Dub Throw) — Automated send catching only specific end-words or phrases.
+
+    Ducking Delay — Automatically attenuates echoes while the dry vocal is active.
+
+    Reverse Delay — Plays each echoed phrase backward.
+
+    Modulated Delay — Adds chorus, vibrato, or flanging to the delay feedback loop.
+       
+    MasteringBOX
+
+    Pitch-Shifted Delay (Crystallizer) — Shifts repeats up or down by intervals on each cycle.
+
+    Filtered / Telephone Delay — Band-passes echoes so they sit behind the dry vocal.
+
+    Doubling Echo — Ultra-short 15–40 ms single repeat thickening the voice.
+
+    Haas Micro-Delay — 5–25 ms hard-panned offset creating psychoacoustic stereo width.
+
+    Diffusion Delay — Smears echoes into a lush, reverb-like wash.
+
+    Self-Oscillating Feedback Delay — Pushes feedback over 100% for runaway dub swells.
+
+    Granular Delay — Chops delayed audio into scattered, pitchable micro-snippets.
+
+    Post-Reverb Delay — Delays the reverberated signal for dreamy, diffused trails.
+
+    Cross-Feedback Stereo Delay — Feeds left delay output into right input and vice versa.
+
+    Oil-Can Delay — Emulates vintage electromechanical rotating-drum warble echoes.
+
+6. Modulation FX (126–150)
+
+Modulation effects animate pitch, phase, amplitude, or stereo position using LFOs or audio-rate signals.
+
+    Classic Chorus — Pitch- and time-modulated copies adding lush thickness.
+
+    Ensemble Chorus — Multi-voice chorus emulating vintage string/choral machines.
+
+    Dimension-D Spatial Chorus — Subtle, wide, motionless thickening without obvious pitch wobble.
+
+    Tri-Chorus — Three independent LFO-modulated delay lines for 80s studio shimmer.
+
+    Standard Flanger — Sub-10 ms modulated delay creating sweeping jet-plane notches.
+
+    Through-Zero Flanger — Emulates dual tape reels crossing exact zero-delay cancellation.
+
+    Negative-Feedback Flanger — Inverted phase feedback yielding hollow, vocal-like sweeps.
+
+    Classic Phaser — All-pass filter network producing swirling, swooshing movement.
+
+    4-Stage Phaser — Subtle, warm vintage swirl.
+
+    12-Stage Phaser — Deep, dense, sci-fi resonant phasing.
+
+    Barber-Pole Phaser — Illusion of infinitely rising or falling phase sweeps.
+
+    Vibrato (Pitch LFO) — Cyclic pitch oscillation adding expressive warble.
+
+    Tremolo (Amplitude LFO) — Rhythmic volume pulsing.
+
+    Harmonic Tremolo — Alternates volume modulation between high and low frequency bands.
+
+    Auto-Pan — Automated left-to-right stereo sweeping.
+       
+    Production Music Live
+
+    Rotary Speaker (Leslie) — Emulates spinning horn and woofer combining tremolo, vibrato, and phase.
+
+    Ring Modulation — Multiplies vocal by a sine/carrier wave for metallic, bell-like sidebands.
+
+    Frequency Shifter — Shifts all frequencies by a fixed Hz amount, breaking harmonic ratios.
+
+    Amplitude Modulation (Audio-Rate) — High-speed volume modulation creating gritty sidebands.
+
+    Uni-Vibe Emulation — Optical-cell phase/vibrato hybrid with lush, asymmetric pulse.
+
+    BBD Analog Chorus — Warm, slightly noisy vintage chorus texture.
+
+    Stereo Detune Modulator — Static opposite pitch offsets left and right.
+
+    Envelope-Triggered Modulation — Modulation depth or speed responds to vocal loudness.
+
+    Random / Sample-and-Hold Mod — Stepped, unpredictable shifts in pitch, filter, or pan.
+
+    Cross-Modulation (FM Vocal) — Uses a secondary oscillator to frequency-modulate the voice.
+
+7. Saturation, Distortion & Lo-Fi FX (151–175)
+
+Harmonic distortion adds warmth, grit, aggression, or vintage analog degradation.
+
+    Triode Tube Saturation — Warm, even-order harmonic enrichment.
+
+    Pentode Tube Saturation — Grittier, odd-order harmonic bite.
+
+    Tape Saturation — Soft high-frequency compression and warm low-mid bump.
+
+    Transformer Saturation — Subtle iron-core weight and transient rounding.
+
+    Console Preamp Drive — Overdriving classic Neve, API, or SSL preamp stages.
+
+    Overdrive — Crunchy, dynamic amp-style clipping.
+
+    Hard Fuzz — Square-wave clipping producing thick, buzzy sustain.
+
+    Octave Fuzz — Rectified distortion injecting upper-octave harmonics.
+
+    Diode Distortion — Sharp, raspy pedal-style grit.
+
+    Wavefolding — Folds waveform peaks inward for complex, metallic synth-like overtones.
+
+    Custom Waveshaping — Arbitrary transfer-curve distortion for surgical harmonic design.
+
+    Bitcrushing — Reduces bit depth (e.g., to 8-bit or 4-bit) for digital quantization grit.
+
+    Sample Rate Reduction (Downsampling) — Adds harsh, metallic aliasing artifacts.
+
+    Vinyl Crackle & Pop — Layers mechanical record surface noise and warmth.
+
+    Cassette Tape Warble — Adds flutter, wow, hiss, and narrow frequency response.
+
+    VHS / Hi-Fi Tape Degradation — Introduces tracking dropouts and analog smear.
+
+    MP3 / Low-Bitrate Codec Artifacting — Emulates watery, phasey 32 kbps compression.
+
+    Multiband Distortion — Applies grit exclusively to mids or highs while keeping lows clean.
+
+    Parallel Distortion — Blends heavily blown-out vocal subtly beneath a clean lead.
+
+    Asymmetric Clipping — Clips positive and negative cycles unevenly for rich even harmonics.
+
+    Tape Hiss & Noise Floor Injection — Adds analog cohesion and vintage realism.
+
+    PWM (Pulse Width) Distortion — Converts vocal contours into buzzing pulse waves.
+
+    Rectification (Half/Full Wave) — Flips negative waveform cycles upward for octave-up buzz.
+
+    Blown Speaker Emulation — Simulates torn cone rattle and harsh peak breakup.
+
+    Exciter Distortion — Generates targeted upper harmonics above 3–5 kHz for sparkle.
+
+8. Stereo Imaging & Spatialization FX (176–200)
+
+Spatial tools control perceived width, depth, elevation, and 3D placement.
+
+    Mid/Side (M/S) Width Expansion — Boosts side channel relative to center.
+
+    Mid/Side EQ — Cuts mud in the sides while boosting presence in the center.
+
+    Stereo Widener (Phase-Based) — Splits mono vocals into wide stereo via complementary EQ/phase.
+
+    Comb-Filter Stereoizer — Routes alternating frequency bands to left and right speakers.
+
+    Haas Stereo Panning — Delays one channel 5–20 ms to pull perception wide.
+
+    Mono Maker (Low-End Centering) — Forces sub-200 Hz frequencies to pure mono.
+
+    LCR (Left-Center-Right) Hard Panning — Places doubles hard left/right with lead dead center.
+
+    Binaural 3D Panning (HRTF) — Simulates head-related acoustics for headphone 360° placement.
+
+    Ambisonic Spatializer — Full-sphere 3D soundfield positioning.
+
+    Dolby Atmos / Object Panning — Places vocals in height and surround channels.
+
+    Doppler Effect — Simulates pitch and volume shift of a voice moving past the listener.
+
+    Distance / Air Absorption Modeling — Attenuates highs and adds reflections to push vocals back.
+
+    Early-Reflection Positioning — Uses directional room bounces to locate the voice in a room.
+
+    Stereo Rotation — Rotates the entire stereo field around the listener.
+
+    Channel Swapping — Inverts left and right stereo information.
+
+    Polarity / Phase Inversion — Flips waveform 180° to fix cancellation or create hollow effects.
+
+    Dynamic Stereo Widener — Expands stereo width only on loud chorus peaks.
+
+    Frequency-Split Panning — Pans high harmonics wider than fundamental frequencies.
+
+    Pseudo-Stereo Reverb Spread — Turns a mono voice stereo using ultra-short stereo ambience.
+
+    Center Channel Extraction / Isolation — Isolates or removes dead-center lead vocals.
+
+    Phantom Center Focusing — Tightens phase correlation for a rock-solid lead image.
+
+    Auto-Panning Micro-Drift — Subtle slow stereo wandering for psychedelic vocals.
+
+    Binaural Beat Layering — Slight frequency offset between ears for hypnotic texture.
+
+    Crossfeed Simulation — Blends left/right channels to mimic speaker listening on headphones.
+
+    Front-to-Back Depth Panning — Coordinates dry/wet ratio, EQ, and pre-delay on one axis.
+
+9. Vocal Doubling, Layering & Choir FX (201–225)
+
+These effects multiply a single performance into stacks, ensembles, or massive crowds.
+
+    ADT (Artificial Double Tracking) — Tape-varispeed style slightly delayed and pitch-drifted copy.
+
+    2-Voice Stereo Doubler — Generates panned left and right vocal copies with timing offsets.
+
+    4-Voice Quad Stacker — Creates dense four-part wide vocal walls.
+
+    Natural Humanizer Doubler — Randomizes micro-timing, pitch, and formant per clone.
+
+    Choir Generator (8–32 Voices) — Transforms one voice into a lush polyphonic choir.
+       
+    Mastering.com
+
+    Gang Vocal Simulator — Adds loose timing, pitch spread, and room ambience for chants.
+
+    Stadium Crowd Chant FX — Multiplies and diffuses voices into thousands of chanting fans.
+
+    Whisper Track Layering — Synthesizes or emphasizes unpitched breathy doubles.
+
+    Octave-Up Falsetto Layer — Blends a pitched-up airy double behind the lead.
+
+    Octave-Down Chest Layer — Adds sub-octave reinforcement for authoritative leads.
+
+    Bus Auto-Tune Choir — Routes stacked harmonies into one aggressive tuner for synth-choir cohesion.
+
+    Formant-Spread Unison — Gives each doubled voice a slightly different vocal-tract timbre.
+
+    Barbershop / Close-Harmony Stacker — Generates tight jazz or barbershop chord voicings.
+
+    Gospel Choir Voicing FX — Wide, rich, octave-doubled multi-part harmony stacks.
+
+    Gregorian Chant Generator — Unison/fifth drone layering with cathedral reverb.
+
+    Ad-Lib Auto-Panner Stack — Alternates background vocal fills across stereo positions.
+
+    Vocal Alignment / Time-Locking — Automatically tightens natural vocal doubles to the lead's timing.
+
+    Pitch-Locked Doubling — Matches double intonation tightly to the lead track.
+
+    Call-and-Response Echo Stack — Combines pitch-shifted doubles with delayed answer phrases.
+
+    Duet Generator — Splits one voice into two distinct gender/formant timbres.
+
+    Soprano-Alto-Tenor-Bass (SATB) Splitter — Distributes harmonies across classical choral ranges.
+
+    Unison Detune Wall — Supersaw-style stacked vocal detuning for EDM hooks.
+
+    Micro-Shifted Ghost Double — Ultra-quiet, heavily diffused double adding subliminal size.
+
+    Pitched-Up Chipmunk Backing — Classic soul/hip-hop sped-up backing vocal layer.
+
+    Breath & Consonant Syncing — Aligns or strips sibilants across stacked layers for clean cohesion.
+
+10. Vocal Synthesis, Resynthesis & AI FX (226–250)
+
+Synthesis engines turn the human voice into electronic instruments, robots, or entirely new voices.
+
+    Analog Band-Pass Vocoder — Imprints vocal formants onto a synthesizer carrier.
+
+    Digital / High-Band Vocoder (32–64 Bands) — Ultra-intelligible robotic vocal synthesis.
+
+    Phase Vocoder — Analyzes and reconstructs frequency/phase bins for extreme manipulation.
+
+    Talk Box (Hardware/Emulated) — Routes synth/guitar audio through a tube shaped by the mouth.
+
+    Polyphonic Vocal Synthesizer — Plays vocal timbres as live synth chords.
+
+    Linear Predictive Coding (LPC) Synth — Emulates 1980s Speak & Spell speech chips.
+
+    Biovox / Vocal Tract Resynthesis — Sculpting breathiness, nasality, and glottal tension directly.
+
+    Compuvox (Computer Speech FX) — Crisp, stepped robotic digital speech synthesis.
+
+    Spectral Vocal Resynthesis — Rebuilds the voice from sine-wave partials.
+
+    Granular Vocal Synth — Turns vocal recordings into playable textured synth pads.
+
+    Wavetable Vocal Extraction — Converts a vocal vowel into a sweeping synth wavetable.
+
+    AI Neural Voice Conversion (RVC) — Transforms one singer's timbre into another vocal model.
+
+    AI Age Transformation — Shifts perceived speaker age younger or older naturally.
+
+    AI Accent / Timbre Morphing — Blends characteristics of two different voices.
+
+    Neural Stem / Acapella Isolation — Extracts vocals from full mixes for remixing.
+
+    Voice-to-MIDI Triggering — Converts sung melodies directly into MIDI notes.
+
+    Voice-to-Instrument Timbre Transfer — Morphs vocal phrasing into cello, flute, or trumpet.
+
+    Glottal Pulse Modeling — Adds or removes vocal fry, grit, and breath noise synthetically.
+
+    Noise-Carrier Vocoder — Uses white/pink noise as carrier for eerie whispered robots.
+
+    Cross-Synthesis (Audio-to-Audio) — Imprints vocal articulation onto drums or guitars.
+
+    Formant-Synced Oscillator — Generates metallic, talking-synth resonances.
+
+    Choir Pad Resynthesizer — Freezes vocal spectra into lush polyphonic synth pads.
+
+    Robotic Monotone Lock — Locks pitch to a single drone note with metallic modulation.
+
+    Cybernetic / Glitch Speech Engine — Combines vocoding with digital dropout artifacts.
+
+    Singing Synthesis (Vocaloid/SynthV) — Generates full vocal performances from text and MIDI.
+
+11. Time, Rhythm, Glitch & Stutter FX (251–275)
+
+Time-domain manipulators slice, loop, warp, and rhythmicize vocal audio.
+
+    Beat Repeat — Loops incoming vocal slices to tempo-synced grid divisions.
+
+    Stutter Edit — Rapid-fire rhythmic syllable retriggers (1/16, 1/32, 1/64).
+
+    Tape Stop / Turntable Brake — Decelerates playback speed and pitch down to a halt.
+
+    Tape Start / Spin-Up — Accelerates playback from silence up to normal pitch.
+
+    Vinyl Scratch FX — Simulates DJ back-and-forth scrubbing over vocal phrases.
+
+    Trance Gate / Rhythmic Gate — Slices sustained vocals into syncopated rhythmic patterns.
+
+    Volume Shaper / Sidechain Pumper — Creates 4-on-the-floor rhythmic pulsing.
+
+    Reverse Vocal Clip — Flips entire words or lines backward.
+
+    Reverse Reverb Pre-Swell — Reversed reverb leading seamlessly into the first word.
+
+    Time-Stretching (Slow-Mo) — Extends vocal length dramatically without changing pitch.
+
+    Time-Compression (Speed-Up) — Shortens vocal duration without raising pitch.
+
+    Paulstretch (Extreme Ambient Stretch) — Stretches seconds into minutes of lush drone.
+
+    Vocal Chopping / Auto-Slicer — Cuts phrases by transients for playable sampler chops.
+
+    Buffer Override / Granular Freeze — Traps a tiny audio buffer in a buzzing micro-loop.
+
+    Random Glitch Repeater — Triggers unpredictable stutters, reverses, and pitch jumps.
+
+    CD Skip Emulation — Simulates scratched optical disc repeating glitches.
+
+    Slip-Mode Scratching — Cuts and scratches while keeping underlying song timing locked.
+
+    Half-Time / Gross Beat FX — Drops vocal playback to half-speed and an octave down rhythmically.
+
+    Double-Time / Speed-Warp — Temporarily doubles vocal playback rate.
+
+    Swing / Groove Quantizer — Shifts vocal syllable timing to match a drum groove.
+
+    Syllable Re-Ordering — Shuffles detected vocal slices into new rhythmic melodies.
+
+    Micro-Loop Pitch Ramp — Shortens a loop length continuously until it becomes a musical tone.
+
+    Reverse-Slice Interleaving — Reverses individual 1/8-note slices while keeping phrase order.
+
+    Drop-Out / Mute Stutter — Inserts rhythmic silent gaps into continuous singing.
+
+    Elastic Timing Alignment — Warps vocal phrasing freely across a beat grid.
+
+12. Spectral & Frequency-Domain FX (276–300)
+
+Spectral processors use FFT (Fast Fourier Transform) analysis to manipulate individual frequency bins.
+
+    Spectral Freeze — Holds the exact frequency snapshot of a vocal indefinitely.
+
+    Spectral Blur / Smear — Softens transients across time for ghostly, dreamy washes.
+
+    Spectral Gate — Mutes only the quietest frequency bins, leaving dominant harmonics.
+
+    Spectral Resonator — Tunes spectral peaks to specific musical chords or scales.
+
+    Spectral Morphing — Smoothly blends the frequency profile of a voice into another sound.
+
+    Spectral Panning — Distributes different frequency bands across the stereo field.
+
+    Spectral Pitch Shifter — Shifts pitch bin-by-bin for crystalline, alien textures.
+
+    Spectral Delay — Applies different delay times to different frequency ranges.
+
+    Spectral Filter / Drawable EQ — Allows painting custom time-frequency masks on a spectrogram.
+
+    Spectral Contrast / Sharpening — Exaggerates peaks vs. valleys for hyper-clear or metallic tones.
+
+    Spectral Compression (Soothe-Style) — Dynamically tames harsh resonant frequencies in real time.
+
+    Spectral Tilt — Shifts overall spectral energy smoothly toward highs or lows.
+
+    Spectral Inverter — Flips high and low frequencies upside down for unearthly sound design.
+
+    Spectral Arpeggiator — Cycles through isolated harmonic partials rhythmically.
+
+    Spectral Shimmer — Cascades upper frequency bins into shimmering trails.
+
+    Harmonic / Percussive Separation — Isolates tonal sung vowels from unpitched consonants.
+
+    Spectral Ducker (Frequency-Specific Sidechain) — Carves only vocal frequencies out of an instrumental.
+
+    Spectral Exciter — Synthesizes upper partials aligned to detected vocal fundamentals.
+
+    Spectral Repair / Inpainting — Reconstructs missing or damaged frequency regions.
+
+    Spectral Chorus — Applies independent subtle modulation to hundreds of frequency bands.
+
+    Spectral Scrambler — Randomly swaps frequency bin positions for glitchy abstraction.
+
+    Spectral Quantizer — Snaps individual FFT partials to a musical scale.
+
+    Spectral Envelope Follower — Maps vocal brightness directly to external synth parameters.
+
+    Spectral Widener — Alternates adjacent frequency bins left and right for mono-compatible width.
+
+    Spectral Formant Warper — Stretches or compresses spectral spacing nonlinearly.
+
+13. Audio Restoration & Cleanup FX (301–325)
+
+Restoration tools remove flaws, noise, and recording artifacts without harming vocal tone.
+   
+MasteringBOX
+
+    Broadband De-Esser — Pulls down full vocal level during harsh "S" and "T" sibilance.
+
+    Split-Band De-Esser — Attenuates only the 4–10 kHz sibilant band when triggered.
+
+    De-Plosive — Targets and removes low-frequency "P" and "B" air bursts.
+
+    Mouth De-Click — Eliminates subtle lip smacks and saliva clicks.
+
+    Broadband De-Click — Strips digital pops and electrical impulse clicks.
+
+    De-Crackle — Removes continuous fine vinyl or static crackle.
+       
+    MasteringBOX
+
+    De-Breath — Automatically attenuates or removes loud inhalations between lines.
+
+    De-Reverb — Strips unwanted room reflections from dry-intended recordings.
+
+    Broadband De-Noise — Learns a noise profile to remove fan, AC, or preamp hiss.
+
+    Adaptive Voice De-Noise — Real-time background noise suppression for live or studio voices.
+
+    De-Hum — Removes 50 Hz / 60 Hz electrical ground loop hum and its harmonics.
+
+    De-Buzz — Eliminates harsh electrical buzz, dimmer whine, and interference.
+
+    De-Clip — Reconstructs squared-off peaks from overloaded digital or analog recordings.
+
+    De-Wind — Filters out low-frequency outdoor wind buffeting.
+
+    De-Rustle — Removes lavalier microphone clothing rub noise.
+
+    De-Bleed — Suppresses headphone click-track or instrument spill in vocal mics.
+
+    De-Essing Dynamic EQ — Surgical, frequency-tracking sibilance control.
+
+    DC Offset Removal — Recenters asymmetrically shifted audio waveforms.
+
+    Phase Rotation / Alignment — Symmetrizes asymmetric vocal waveforms for extra headroom.
+
+    Azimuth Correction — Fixes stereo phase misalignment from analog tape transfers.
+
+    Wow & Flutter Removal — Stabilizes pitch wobble from old tape recordings.
+
+    Dialogue Isolate — AI separation of speech from heavy street or crowd noise.
+
+    Ambience Match — Fills edited silent gaps with matching natural room tone.
+
+    Sibilance De-Harsher — Smooths brittle upper-midrange fatigue (2–5 kHz).
+
+    Consonant Recovery — Restores intelligibility to muffled or over-denoised speech.
+
+14. Psychoacoustic & Harmonic Enhancement FX (326–350)
+
+Psychoacoustic processors leverage human hearing perception to make vocals feel bigger, clearer, or louder.
+
+    Aural Exciter (Aphex-Style) — Synthesizes phase-shifted upper harmonics for airy sparkle.
+
+    Sub-Harmonic Synthesizer — Generates octave-below harmonics for chesty depth.
+
+    Psychoacoustic Bass Enhancer (MaxxBass) — Creates upper harmonics that imply deep bass on small speakers.
+
+    Air / Sheen Enhancer — Ultra-high band harmonic polishing above 12 kHz.
+
+    Presence / Clarity Enhancer — Dynamically lifts speech intelligibility bands.
+
+    Harmonic Balance Maximizer — Evenly fills gaps in the vocal's overtone series.
+
+    Loudness Contour (Fletcher-Munson) — Compensates tonal balance for low-volume listening.
+
+    Transient Articulator — Emphasizes initial consonant bursts to cut through dense mixes.
+
+    Warmth / Body Enhancer — Adds controlled 2nd-order harmonics in the 150–300 Hz zone.
+
+    3D Psychoacoustic Depth Processor — Uses micro-reflections and EQ to simulate proximity.
+
+    Masking Unmasker — Dynamically shifts conflicting instrument frequencies out of the vocal's way.
+
+    Vowel Resonance Enhancer — Accentuates natural human singing formant (~2.8–3.2 kHz).
+
+    Micro-Dynamics Expander — Restores lifelike punch to overly compressed takes.
+
+    Perceptual Loudness Leveler — Matches perceived volume rather than raw peak amplitude.
+
+    Shepard Tone Illusion FX — Creates endlessly rising or falling harmonic tension behind vocals.
+
+    Harmonic Saturation Tilt — Adds more grit to highs than lows for crisp edge.
+
+    Stereo Harmonic Exciter — Applies harmonic sparkle exclusively to stereo side channels.
+
+    Focus / Center-Weight Enhancer — Tightens vocal energy into the perceived center sweet spot.
+
+    Breathiness Enhancer — Lifts high-frequency airy noise floor on intimate ballads.
+
+    Velvet / De-Edger — Psychoacoustically smooths fatiguing upper-mid spikes.
+
+    Binaural Presence Boost — Enhances spatial cues that make vocals feel inches from the ear.
+
+    Dynamic Harmonic Injection — Adds saturation only on loud belted notes.
+
+    Fundamental Reinforcement — Tracks the sung pitch and boosts its exact base frequency.
+
+    Overtone Suppressor — Tames piercing upper harmonics on shrill vocal passages.
+
+    Acoustic Intimacy Simulator — Mimics close-ear whisper acoustics with subtle proximity EQ.
+
+15. Acoustic, Cabinet, Mic & Physical Modeling FX (351–375)
+
+Physical modelers re-voice a vocal through virtual microphones, speakers, amplifiers, or physical enclosures.
+
+    Large-Diaphragm Tube Mic Model — Emulates classic U47/C12 warmth and silky top end.
+
+    Large-Diaphragm FET Mic Model — Emulates U87/414 crisp midrange focus.
+
+    Vintage Ribbon Mic Model — Dark, smooth highs with pronounced figure-8 proximity warmth.
+
+    Broadcast Dynamic Mic Model — Emulates SM7B/RE20 punchy, controlled midrange.
+
+    Lo-Fi Bullet Harmonica Mic Model — Crunchy, honky, saturated blues vocal tone.
+
+    Guitar Combo Amp Simulator — Re-amps vocals through tube guitar amps and 12" speakers.
+
+    Bass Amp Cabinet Simulator — Thickens vocals with deep, round low-mid resonance.
+
+    Bullhorn / Megaphone Physical Model — Simulates horn resonance, distortion, and limited bandwidth.
+
+    Walkie-Talkie / Two-Way Radio — Adds squelch bursts, static, and narrow comms filtering.
+
+    Intercom / Drive-Thru Speaker — Tinny, resonant, heavily clipped small-speaker tone.
+
+    1920s Gramophone / Wax Cylinder — Mechanical horn resonance with heavy scratch and roll-off.
+
+    Old Television Speaker — Boxy plastic-enclosure coloration.
+
+    Car Stereo / Dashboard Speaker — Simulates cramped cabin acoustics and rattling midrange.
+
+    PA Horn / Train Station Tannoy — Echoey, metallic public-address dispersion.
+
+    Cell Phone / VoIP Codec — Digital packet-loss glitches and cellular compression.
+
+    Acoustic Guitar Body Convolver — Resonates vocals through a hollow wooden guitar body.
+
+    Piano Soundboard Sympathetic Resonance — Vibrates virtual piano strings in response to singing.
+
+    Metal Tube / Pipe Resonator — Adds tubular, industrial ringing resonances.
+
+    Cardboard Box / Closet Enclosure — Tight, boxy, damped physical reflections.
+
+    Glass Jar / Bucket Enclosure — Hollow, ringing midrange resonances.
+
+    Underwater / Hydrophone Model — Heavy low-pass muffled acoustics with bubble modulation.
+
+    Next-Room / Through-the-Wall FX — Deep low-pass filtering with muffled room bleed.
+
+    Subway Tunnel / Concrete Vault — Bright, metallic slap reflections and long boom.
+
+    Forest / Outdoor Open-Air Model — Slapback reflections off distant surfaces without room boom.
+
+    Acoustic Feedback Simulator — Controlled resonant howling mimicking a mic near a speaker.
+
+16. Character, Genre & Signature Vocal FX (376–400)
+
+Recognizable multi-effect chains tied to iconic genres and production styles.
+
+    T-Pain / Cher Hard-Tune Chain — Zero-ms retune, formant-neutral, crisp compression.
+
+    Travis Scott / Trap Ad-Lib Wash — Heavy Auto-Tune, huge dark reverb, ping-pong delay, wide pan.
+
+    Bon Iver / Messina (Prismizer) — Real-time MIDI-controlled polyphonic pitch/formant harmony stack.
+
+    Daft Punk / French House Vocoder — Tight 16-band vocoder layered with bright synth chords.
+
+    Imogen Heap / Acapella Harmony Engine — Lush multi-voice real-time chordal vocoding.
+
+    Billie Eilish / ASMR Intimate Chain — Close-mic whisper, extreme compression, subtle wide doubles.
+
+    80s Synth-Pop Gated Vocal — Bright plate reverb, chorus, and gated snare-style ambient punch.
+
+    90s Grunge Slap-Fuzz Vocal — Midrange saturation, short tape slap, and raw room ambience.
+
+    60s Motown / Soul Chamber Vocal — Tube preamp drive, warm slapback, and mono echo chamber.
+
+    70s Disco Crisp Air Vocal — Exciter sheen, tight VCA compression, and lush string-like plate.
+
+    Dub Reggae Spring-and-Tape Throw — Automated dub siren delays feeding heavily driven spring reverb.
+
+    Chopped & Screwed Vocal — Pitched-down, slowed-down Houston hip-hop stutter chops.
+
+    Nightcore / Sped-Up Pop Vocal — +20–30% varispeed pitch and formant elevation.
+
+    Vaporwave / Slowed + Reverb — Deeply slowed, pitch-dropped vocal drowned in lush hall reverb.
+
+    Hyperpop / Glitchcore Chain — Extreme formant shift up, hard-tune, OTT compression, bitcrush.
+
+    Phonk / Memphis Lo-Fi Vocal — Band-passed, tape-saturated, pitch-shifted cassette sample feel.
+
+    Metalcore / Screamo Fry Chain — Parallel distortion, aggressive transient punch, tight slapback.
+
+    Shoestring / Shoegaze Buried Vocal — 60%+ wet dreamy reverb, chorus, and high-cut haze.
+
+    Neo-Soul Warm Pocket Vocal — Optical leveling, subtle tape saturation, dark room ambience.
+
+    UK Drill / Grime Dark Vocal — Dry, upfront FET punch with occasional pitched-down ad-lib throws.
+
+    EDM Big-Room Festival Vocal — Heavy OTT multiband compression, sidechain pump, massive shimmer.
+
+    Psytrance Alien Mantras — FM modulation, rhythmic gating, resonant phaser, stereo ping-pong.
+
+    Lo-Fi Hip-Hop Radio Vocal — Vinyl crackle, warm low-pass, slight wow/flutter, mono focus.
+
+    Classic Rock Stadium Anthem — Thick ADT doubling, 1176 smash, bright plate, long stereo delay.
+
+    Opera / Classical Natural Hall — Transparent linear-phase EQ and authentic convolution hall IR.
+
+17. Experimental, Sound Design & Sci-Fi FX (401–425)
+
+Transformative effects built for cinema, gaming, horror, and avant-garde sound design.
+
+    Demon / Monster Growl — Sub-octave shift, downward formant drop, growling distortion, dark reverb.
+
+    Alien / Insectoid Chitter — High-rate ring modulation with fast formant LFOs.
+
+    Ghost / Apparition Whisper — Reverse reverb swell, spectral blur, airy high-pass, breath layer.
+
+    Cyborg / Android Comm — Short metallic flanger, subtle vocoder blend, crisp digital compression.
+
+    Spacesuit / Astronaut Helmet — Tight enclosed resonance, breathing emphasis, radio beep squelch.
+
+    Chipmunk / Helium Voice — Upward pitch and formant shift without tempo change.
+
+    Giant / Titan Voice — Deep pitch drop, stretched formants, massive sub-bass and cavern boom.
+
+    Poltergeist / Possessed Multi-Voice — Layered whisper, normal, and octave-down voices slightly out of sync.
+
+    Time-Warp / Portal Vocal — Sweeping phaser, pitch dive, and reverse granular delay.
+
+    Hologram Glitch Voice — Intermittent bitcrushing, digital dropouts, and thin band-pass filtering.
+
+    Radio Static Dropout — Random amplitude gating filled with white-noise bursts.
+
+    Whisper-to-Scream Morph — Automated crossfade from dry breathy vocal into distorted formant roar.
+
+    Metallic Bell / Gong Convolver — Convolves voice with metallic percussion hits.
+
+    Bowed-Glass / Ethereal Morph — Spectral morphing between singing and bowed crystal glasses.
+
+    Electric Arc / Taser Modulation — Buzzing high-voltage crackle driven by vocal envelope.
+
+    Underwater Bubble Modulator — Resonant low-pass filter modulated by bubbling LFO patterns.
+
+    Frozen Ice-Crystal Vocal — High-pitched granular shimmer with brittle resonant filtering.
+
+    Swarm / Hive-Mind Voice — Dozens of micro-detuned, rhythmically staggered whisper clones.
+
+    Broken Animatronic Voice — Erratic pitch droop, mechanical clicks, and lo-fi speaker distortion.
+
+    Telepathic / Inside-the-Head Voice — Binaural ultra-wide whispers paired with intimate dry center.
+
+    Laser / Sci-Fi Zapper Sweep — Extreme resonant filter pings triggered by vocal consonants.
+
+    Reverse-Granular Cloud — Dissolves speech into backwards floating harmonic clouds.
+
+    Sub-Zero Time-Freeze — Slows vocal down 1000% with icy metallic comb filtering.
+
+    Static-Electricity Whisper — High-pass noise gate triggered by vocal sibilants.
+
+    Dimensional Rift Echo — Delay taps that pitch-shift and pan erratically in 3D space.
+
+18. Live Performance & Hardware Vocal FX (426–450)
+
+Real-time, low-latency vocal effects engineered for stage rigs, vocal pedals, and live streaming.
+
+    Real-Time Live Pitch Correction — Zero-latency stage tuning for live vocals.
+
+    Auto-Feedback Suppressor — Detects and notches out ringing stage monitor frequencies automatically.
+
+    Foot-Switched Harmony Trigger — Engages instant multi-part harmonies on choruses.
+
+    Guitar-Tracked Live Harmonizer — Reads live guitar chords to voice vocal harmonies automatically.
+
+    Live Vocal Looper / Overdub — Records and stacks live beatboxing and vocal layers on the fly.
+
+    Push-to-Talk FX Throw — Momentary footswitch sending a single word into delay or megaphone.
+
+    Beatbox Sub-Bass Enhancer — Tracks low vocal kicks and injects clean sub-sine weight.
+
+    Live Stage Doubler — Thickens solo live vocals without phasing in mono PA systems.
+
+    Stage Mic Impedance Switcher — Alters preamp tone by changing hardware input impedance.
+
+    Live Talkback / Stage Comm Mute — Routes voice to band in-ears while muting front-of-house.
+
+    In-Ear Monitor (IEM) Ambience Blend — Adds controlled room reverb so singers don't feel isolated.
+
+    Adaptive Live Tone Control — Auto-EQ, de-ess, and compression tailored for live mic technique.
+
+    Live Megaphone Stomp — Single-click distortion and band-pass for rock/hip-hop hooks.
+
+    Real-Time Tap-Tempo Delay — Foot-tapped delay syncing to live drummers without a click track.
+
+    Live DJ-Style Vocal Stutter — Hardware pad-triggered beat repeat for live electronic sets.
+
+    Crowd-Mic Ducking — Lowers audience mics automatically while the vocalist sings.
+
+    Live Opto-Style Stage Limiter — Protects PA systems from sudden screams or mic drops.
+
+    Live Vocoder Mic-to-Synth Rig — Gooseneck mic driving a live hardware synthesizer vocoder.
+
+    Live Talk Box Rig — Stage amp driving a mouth tube back into the main vocal mic.
+
+    Wireless RF Compander Emulation — Slight dynamic snap characteristic of pro stage wireless mics.
+
+    Live Stereo Chorus Pedal — Adds lush width to live acoustic ballads.
+
+    Vocal Beat-Slicer Pad — Real-time rhythmic chopping synced to MIDI clock.
+
+    Live Formant / Robot Button — Instant character shift for live comedy, DJs, or electronic acts.
+
+    Stage Proximity Compensator — Dynamic low-end control as singers move on and off the mic.
+
+    Zero-Latency Hardware Monitoring FX — DSP-powered comfort reverb during studio tracking.
+
+19. Routing, Bus & Hybrid Chain FX (451–475)
+
+Advanced vocal effects created by combining processors through specialized routing and parallel bussing.
+
+    Parallel Heavy Saturation Bus — Distorted vocal copy tucked underneath for weight and cut.
+
+    Parallel Octave-Up Air Bus — Pitched-up, heavily high-passed whisper layer for modern sheen.
+
+    Parallel Sub-Octave Weight Bus — Low-passed octave-down send adding subtle chest authority.
+
+    Sidechained Reverb Bus — Dry vocal ducks the reverb return for clean clarity.
+
+    Sidechained Delay Bus — Echoes stay tucked during singing and bloom in gaps.
+
+    Reverb-Into-Distortion Chain — Drives reverb tails through overdrive for shoegaze/industrial grit.
+
+    Distortion-Into-Reverb Chain — Softens harsh distorted vocals in a lush ambient space.
+
+    Delay-Into-Reverb Chain — Washes rhythmic echoes into a cohesive atmospheric bed.
+
+    Reverb-Into-Compression Chain — Pulls up quiet reverb tails dramatically for huge 80s size.
+
+    Pre-Fader Ghost Reverb Send — Mutes dry vocal while leaving only its ghostly reverb tail.
+
+    Post-Fader Automated Throw Bus — Rides send levels only on key emotional words.
+
+    Multiband Reverb Send — Sends only vocal mids (500 Hz–5 kHz) to reverb, keeping lows/highs dry.
+
+    Mid-Only Vocal Compression — Compresses center vocal while leaving stereo FX untouched.
+
+    Side-Only Vocal Widening — Adds chorus or shimmer strictly to the stereo side channels.
+
+    Vocal Bus Glue Compression — Binds lead and backing vocals together on one group bus.
+
+    Background Vocal (BGV) Auto-Panned Bus — Applies shared EQ, compression, and width to all harmonies.
+
+    De-Esser Before Reverb Send — Strips sibilance before hitting reverb to prevent harsh splashy tails.
+
+    Feedback Loop Send-to-Send — Routes delay output into reverb and reverb back into delay.
+
+    Inverted-Polarity Cancellation Trick — Uses phase cancellation to isolate wet-only FX tails.
+
+    Dynamic EQ Instrumental Carving — Vocal bus sidechains an EQ dip on the instrumental bus.
+
+    Parallel OTT (Over-The-Top) Bus — Blends extreme upward/downward multiband compression subtly.
+
+    Dual-Mono Independent Processing — Processes left and right vocal channels with different EQs/comps.
+
+    Transient-Split Processing — Sends vocal consonants to one chain and sustained vowels to another.
+
+    L/R Asymmetric Delay Bus — Short slap on left, longer dotted-eighth on right for wide depth.
+
+    Master Vocal Chain Saturation — Subtle tape/tube glue across the combined lead + FX stem.
+
+20. Broadcast, Dialogue, Podcast & Foley Vocal FX (476–500)
+
+Specialized vocal processing for film post-production, radio, podcasts, and audiobooks.
+
+    Broadcast Multiband Limiter — Delivers dense, punchy, radio-ready vocal loudness.
+
+    LUFS Loudness Normalizer — Targets exact platform standards (-14, -16, or -24 LUFS).
+
+    Voiceover Auto-Ducker — Automatically lowers background music whenever a narrator speaks.
+
+    Podcast Voice Leveler — Balances quiet and loud speakers across multi-mic interviews.
+
+    ADR Room-Tone Matcher — Matches studio-recorded film dialogue to on-set location acoustics.
+
+    Worldizing (Acoustic Re-Recording) — Plays dialogue through real spaces/speakers to sit in a film scene.
+
+    Off-Axis Microphone Emulation — Simulates a character turning their head away from the boom mic.
+
+    Phone-Line Call-In Processor — Realistic cellular/landline filtering for radio callers or film scenes.
+
+    Newsroom / Studio Desk Presence — Crisp, authoritative broadcast EQ curve.
+
+    Audiobook ACX Compliance Chain — Meets strict RMS, peak, and noise-floor mastering specs.
+
+    Crowd Walla / Background Chatter FX — Diffuses and pans voices into unintelligible ambient crowd beds.
+
+    PA / Airport Announcement Chain — Horn filtering plus large terminal slapback and reverb.
+
+    In-Car Dialogue Spatializer — Tight, damped interior glass/upholstery reflections.
+
+    Helmet / Visor Muffling — Simulates speech trapped inside a motorcycle or tactical helmet.
+
+    Mask / Cloth Muffling — High-frequency attenuation mimicking speech through fabric or a respirator.
+
+    Megaphone / Protest Crowd Bleed — Distorted bullhorn mixed with outdoor street ambience.
+
+    TV / Radio Playing in Background — Small-speaker filtering plus room distance modeling.
+
+    Interrogation Room / Concrete Echo — Cold, hard-walled slapback reflections for dramatic dialogue.
+
+    Voiceover Chest-Boost (FM Radio Voice) — Pronounced 100–160 Hz warmth with crisp 5 kHz presence.
+
+    Automatic Dialogue Levelling (AGC) — Real-time gain riding for unpredictable live broadcasts.
+
+    Whisper-to-Room Distance Fade — Smoothly transitions a narrator from close-mic to distant space.
+
+    Lip-Sync / Time-Align Processor — Micro-stretches ADR takes to lock precisely to on-screen lips.
+
+    Binaural Podcast Spatializer — Places co-hosts slightly left and right for natural headphone listening.
+
+    Speech Intelligibility Maximizer — Prioritizes 1–4 kHz clarity over noisy video game or film explosions.
+
+    Archival Newsreel / Vintage Documentary FX — Optical film-track distortion, crackle, and narrow bandwidth.
